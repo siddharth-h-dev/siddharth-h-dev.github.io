@@ -1,3 +1,5 @@
 remote_theme: jekyll/minima
 title: My 4K World
 description: My perspective of this world...   
+plugins:
+  - jekyll-feed
